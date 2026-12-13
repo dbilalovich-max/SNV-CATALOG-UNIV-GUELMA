@@ -1,0 +1,25 @@
+{
+ "name": "فهرس البحث الإلكتروني - مكتبة الكلية",
+ "short_name": "فهرس المكتبة",
+ "description": "فهرس مكتبة كلية علوم الطبيعة والحياة وعلوم الأرض والكون",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "dir": "rtl",
+ "lang": "ar",
+ "background_color": "#0b4f44",
+ "theme_color": "#0b4f44",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
